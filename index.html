@@ -53,8 +53,8 @@
   .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:10px}
   .legend strong{color:var(--text);font-weight:600}
   .note{font-size:12.5px;color:var(--muted);margin-top:6px}
+  #errBanner{display:none;background:#fdeaea;border:1px solid #f2b8b8;color:#8a1f1f;font-size:13px;padding:10px 14px;border-radius:8px;margin-bottom:14px}
 
-  /* ---------- phone cards (hidden on desktop) ---------- */
   #cardList{display:none}
   .gcard{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px;background:#fff}
   .gcard.hit{background:#f2fbf5;border-color:#bfe6cd}
@@ -89,7 +89,7 @@
 </style>
 </head>
 <body>
-<script id="embedded-state" type="application/json">{"savedAt":1798748432187,"params":{"league":3.16,"home":0.025,"weight":0.5,"thresh":0.02,"cal":1,"cap":1},"teams":[{"name":"Anaheim Ducks","xgf":3.2,"xga":3.27},{"name":"Boston Bruins","xgf":2.93,"xga":3.47},{"name":"Buffalo Sabres","xgf":3.3,"xga":3.13},{"name":"Calgary Flames","xgf":3,"xga":3.47},{"name":"Carolina Hurricanes","xgf":3.97,"xga":2.63},{"name":"Chicago Blackhawks","xgf":2.66,"xga":3.35},{"name":"Colorado Avalanche","xgf":3.47,"xga":2.97},{"name":"Columbus Blue Jackets","xgf":2.82,"xga":3.31},{"name":"Dallas Stars","xgf":3.15,"xga":2.76},{"name":"Detroit Red Wings","xgf":3.07,"xga":3.1},{"name":"Edmonton Oilers","xgf":3.1,"xga":3.18},{"name":"Florida Panthers","xgf":3.5,"xga":3.1},{"name":"Los Angeles Kings","xgf":3.21,"xga":3.19},{"name":"Minnesota Wild","xgf":3.7,"xga":2.62},{"name":"Montreal Canadiens","xgf":3.15,"xga":3.32},{"name":"Nashville Predators","xgf":3.29,"xga":2.92},{"name":"New Jersey Devils","xgf":3.59,"xga":2.82},{"name":"New York Islanders","xgf":2.92,"xga":3.27},{"name":"New York Rangers","xgf":3.21,"xga":3.36},{"name":"Ottawa Senators","xgf":3.19,"xga":2.95},{"name":"Philadelphia Flyers","xgf":2.96,"xga":3.04},{"name":"Pittsburgh Penguins","xgf":3.13,"xga":3.19},{"name":"San Jose Sharks","xgf":2.73,"xga":3.61},{"name":"Seattle Kraken","xgf":2.68,"xga":3.47},{"name":"St. Louis Blues","xgf":3.15,"xga":3.27},{"name":"Tampa Bay Lightning","xgf":3.22,"xga":3.02},{"name":"Toronto Maple Leafs","xgf":2.95,"xga":3.23},{"name":"Utah Mammoth","xgf":3.51,"xga":2.91},{"name":"Vancouver Canucks","xgf":2.57,"xga":3.54},{"name":"Vegas Golden Knights","xgf":3.27,"xga":2.93},{"name":"Washington Capitals","xgf":3.44,"xga":3.3},{"name":"Winnipeg Jets","xgf":3.06,"xga":3.39}],"goalies":[{"name":"I Sorokin","gsax":0.728},{"name":"L Ullmark","gsax":0.695},{"name":"J Hofer","gsax":0.573},{"name":"P Kochetkov","gsax":0.534},{"name":"J Oettinger","gsax":0.467},{"name":"J Fowler","gsax":0.461},{"name":"S Varlamov","gsax":0.62},{"name":"N Daws","gsax":0.393},{"name":"J Markstrom","gsax":0.359},{"name":"A Hill","gsax":0.357},{"name":"T Jarry ","gsax":0.342},{"name":"D Commesso","gsax":0.339},{"name":"D Levi","gsax":0.282},{"name":"J Saros","gsax":0.268},{"name":"A Stolarz","gsax":0.251},{"name":"J Wallstedt","gsax":0.24},{"name":"P DiPietro","gsax":1.035},{"name":"M Postava","gsax":1.337},{"name":"M Bussi","gsax":0.212},{"name":"A Vasilevskiy","gsax":0.19},{"name":"C Hellebuyck","gsax":0.189},{"name":"C Talbot","gsax":0.189},{"name":"A Schmid","gsax":0.156},{"name":"M Blackwood","gsax":0.118},{"name":"A Nedeljkovic","gsax":0.113},{"name":"C Ellis","gsax":0.108},{"name":"A Forsberg","gsax":0.112},{"name":"S Skinner","gsax":0.073},{"name":"D Garand","gsax":0.078},{"name":"U-P Luukkonen","gsax":0.081},{"name":"L Thompson","gsax":0.084},{"name":"D Tarasov","gsax":0.073},{"name":"D Wolf","gsax":-0.008},{"name":"J Woll","gsax":-0.013},{"name":"J Korpisalo","gsax":-0.016},{"name":"D Hildeby","gsax":-0.056},{"name":"P Grubauer","gsax":-0.068},{"name":"Y Askarov","gsax":-0.109},{"name":"C Hart","gsax":-0.156},{"name":"K Vejmelka","gsax":-0.17},{"name":"J Dobes","gsax":-0.185},{"name":"J Swayman","gsax":-0.184},{"name":"V Husso","gsax":-0.199},{"name":"J Greaves","gsax":-0.183},{"name":"D Vladar","gsax":-0.225},{"name":"S Bobrovsky","gsax":-0.226},{"name":"J Ersson","gsax":-0.274},{"name":"L Merilinen","gsax":-0.264},{"name":"S Knight","gsax":-0.262},{"name":"S Murashov","gsax":-0.258},{"name":"J Annunen","gsax":-0.236},{"name":"A Silovs","gsax":-0.422},{"name":"D Kuemper","gsax":-0.417},{"name":"J Daccord","gsax":-0.469},{"name":"L Brossoit","gsax":-0.177},{"name":"S Wedgewood","gsax":-0.56},{"name":"J Gibson","gsax":-0.645},{"name":"C DeSmith","gsax":-0.7},{"name":"J Allen","gsax":-0.701},{"name":"L Dostal","gsax":-0.714},{"name":"S Cossa","gsax":-0.774},{"name":"C Lindgren","gsax":-0.863},{"name":"K Lankinen","gsax":-1.164}],"slate":[{"date":"12/30/2026","home":"Los Angeles Kings","away":"Toronto Maple Leafs","hg":"A Forsberg","ag":"S Bobrovsky","k":1.67,"l":2.24,"gh":3,"ga":2,"kal":"","fill":""},{"date":"12/31/2026","home":"Ottawa Senators","away":"Pittsburgh Penguins","hg":"L Ullmark","ag":"A Silovs","k":1.49,"l":2.81,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Detroit Red Wings","away":"Carolina Hurricanes","hg":"M Postava","ag":"P Kochetkov","k":3.38,"l":1.367,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Columbus Blue Jackets","away":"Washington Capitals","hg":"C Talbot","ag":"C Lindgren","k":2.01,"l":1.892,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Vegas Golden Knights","away":"St. Louis Blues","hg":"C Hart","ag":"J Hofer","k":1.68,"l":2.33,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Utah Mammoth","away":"Colorado Avalanche","hg":"K Vejmelka","ag":"S Wedgewood","k":2.12,"l":1.806,"gh":"","ga":"","kal":46,"fill":""},{"date":"12/31/2026","home":"Calgary Flames","away":"Winnipeg Jets","hg":"D Wolf","ag":"S Skinner","k":2.18,"l":1.763,"gh":"","ga":"","kal":44,"fill":""},{"date":"12/31/2026","home":"Dallas Stars","away":"New York Rangers","hg":"C DeSmith","ag":"J Korpisalo","k":1.671,"l":2.34,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Tampa Bay Lightning","away":"Montreal Canadiens","hg":"A Vasilevskiy","ag":"J Fowler","k":1.97,"l":1.934,"gh":"","ga":"","kal":"","fill":""}]}</script>
+<script id="embedded-state" type="application/json">{"savedAt":1798749237181,"params":{"league":3.16,"home":0.025,"weight":0.5,"thresh":0.02,"cal":1,"cap":1},"teams":[{"name":"Anaheim Ducks","xgf":3.2,"xga":3.27},{"name":"Boston Bruins","xgf":2.93,"xga":3.47},{"name":"Buffalo Sabres","xgf":3.3,"xga":3.13},{"name":"Calgary Flames","xgf":3,"xga":3.47},{"name":"Carolina Hurricanes","xgf":3.97,"xga":2.63},{"name":"Chicago Blackhawks","xgf":2.66,"xga":3.35},{"name":"Colorado Avalanche","xgf":3.47,"xga":2.97},{"name":"Columbus Blue Jackets","xgf":2.82,"xga":3.31},{"name":"Dallas Stars","xgf":3.15,"xga":2.76},{"name":"Detroit Red Wings","xgf":3.07,"xga":3.1},{"name":"Edmonton Oilers","xgf":3.1,"xga":3.18},{"name":"Florida Panthers","xgf":3.5,"xga":3.1},{"name":"Los Angeles Kings","xgf":3.21,"xga":3.19},{"name":"Minnesota Wild","xgf":3.7,"xga":2.62},{"name":"Montreal Canadiens","xgf":3.15,"xga":3.32},{"name":"Nashville Predators","xgf":3.29,"xga":2.92},{"name":"New Jersey Devils","xgf":3.59,"xga":2.82},{"name":"New York Islanders","xgf":2.92,"xga":3.27},{"name":"New York Rangers","xgf":3.21,"xga":3.36},{"name":"Ottawa Senators","xgf":3.19,"xga":2.95},{"name":"Philadelphia Flyers","xgf":2.96,"xga":3.04},{"name":"Pittsburgh Penguins","xgf":3.13,"xga":3.19},{"name":"San Jose Sharks","xgf":2.73,"xga":3.61},{"name":"Seattle Kraken","xgf":2.68,"xga":3.47},{"name":"St. Louis Blues","xgf":3.15,"xga":3.27},{"name":"Tampa Bay Lightning","xgf":3.22,"xga":3.02},{"name":"Toronto Maple Leafs","xgf":2.95,"xga":3.23},{"name":"Utah Mammoth","xgf":3.51,"xga":2.91},{"name":"Vancouver Canucks","xgf":2.57,"xga":3.54},{"name":"Vegas Golden Knights","xgf":3.27,"xga":2.93},{"name":"Washington Capitals","xgf":3.44,"xga":3.3},{"name":"Winnipeg Jets","xgf":3.06,"xga":3.39}],"goalies":[{"name":"I Sorokin","gsax":0.728},{"name":"L Ullmark","gsax":0.695},{"name":"J Hofer","gsax":0.573},{"name":"P Kochetkov","gsax":0.534},{"name":"J Oettinger","gsax":0.467},{"name":"J Fowler","gsax":0.461},{"name":"S Varlamov","gsax":0.62},{"name":"N Daws","gsax":0.393},{"name":"J Markstrom","gsax":0.359},{"name":"A Hill","gsax":0.357},{"name":"T Jarry ","gsax":0.342},{"name":"D Commesso","gsax":0.339},{"name":"D Levi","gsax":0.282},{"name":"J Saros","gsax":0.268},{"name":"A Stolarz","gsax":0.251},{"name":"J Wallstedt","gsax":0.24},{"name":"P DiPietro","gsax":1.035},{"name":"M Postava","gsax":1.337},{"name":"M Bussi","gsax":0.212},{"name":"A Vasilevskiy","gsax":0.19},{"name":"C Hellebuyck","gsax":0.189},{"name":"C Talbot","gsax":0.189},{"name":"A Schmid","gsax":0.156},{"name":"M Blackwood","gsax":0.118},{"name":"A Nedeljkovic","gsax":0.113},{"name":"C Ellis","gsax":0.108},{"name":"A Forsberg","gsax":0.112},{"name":"S Skinner","gsax":0.073},{"name":"D Garand","gsax":0.078},{"name":"U-P Luukkonen","gsax":0.081},{"name":"L Thompson","gsax":0.084},{"name":"D Tarasov","gsax":0.073},{"name":"D Wolf","gsax":-0.008},{"name":"J Woll","gsax":-0.013},{"name":"J Korpisalo","gsax":-0.016},{"name":"D Hildeby","gsax":-0.056},{"name":"P Grubauer","gsax":-0.068},{"name":"Y Askarov","gsax":-0.109},{"name":"C Hart","gsax":-0.156},{"name":"K Vejmelka","gsax":-0.17},{"name":"J Dobes","gsax":-0.185},{"name":"J Swayman","gsax":-0.184},{"name":"V Husso","gsax":-0.199},{"name":"J Greaves","gsax":-0.183},{"name":"D Vladar","gsax":-0.225},{"name":"S Bobrovsky","gsax":-0.226},{"name":"J Ersson","gsax":-0.274},{"name":"L Merilinen","gsax":-0.264},{"name":"S Knight","gsax":-0.262},{"name":"S Murashov","gsax":-0.258},{"name":"J Annunen","gsax":-0.236},{"name":"A Silovs","gsax":-0.422},{"name":"D Kuemper","gsax":-0.417},{"name":"J Daccord","gsax":-0.469},{"name":"L Brossoit","gsax":-0.177},{"name":"S Wedgewood","gsax":-0.56},{"name":"J Gibson","gsax":-0.645},{"name":"C DeSmith","gsax":-0.7},{"name":"J Allen","gsax":-0.701},{"name":"L Dostal","gsax":-0.714},{"name":"S Cossa","gsax":-0.774},{"name":"C Lindgren","gsax":-0.863},{"name":"K Lankinen","gsax":-1.164}],"slate":[{"date":"12/30/2026","home":"Los Angeles Kings","away":"Toronto Maple Leafs","hg":"A Forsberg","ag":"S Bobrovsky","k":1.67,"l":2.24,"gh":3,"ga":2,"kal":"","fill":""},{"date":"12/31/2026","home":"Ottawa Senators","away":"Pittsburgh Penguins","hg":"L Ullmark","ag":"A Silovs","k":1.49,"l":2.81,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Detroit Red Wings","away":"Carolina Hurricanes","hg":"M Postava","ag":"P Kochetkov","k":3.38,"l":1.367,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Columbus Blue Jackets","away":"Washington Capitals","hg":"C Talbot","ag":"C Lindgren","k":2.01,"l":1.892,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Vegas Golden Knights","away":"St. Louis Blues","hg":"C Hart","ag":"J Hofer","k":1.68,"l":2.33,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Utah Mammoth","away":"Colorado Avalanche","hg":"K Vejmelka","ag":"S Wedgewood","k":2.12,"l":1.806,"gh":"","ga":"","kal":46,"fill":"Y"},{"date":"12/31/2026","home":"Calgary Flames","away":"Winnipeg Jets","hg":"D Wolf","ag":"S Skinner","k":2.18,"l":1.763,"gh":"","ga":"","kal":44,"fill":""},{"date":"12/31/2026","home":"Dallas Stars","away":"New York Rangers","hg":"C DeSmith","ag":"J Korpisalo","k":1.671,"l":2.34,"gh":"","ga":"","kal":"","fill":""},{"date":"12/31/2026","home":"Tampa Bay Lightning","away":"Montreal Canadiens","hg":"A Vasilevskiy","ag":"J Fowler","k":1.97,"l":1.934,"gh":"","ga":"","kal":"","fill":""}]}</script>
 <header>
   <div class="top">
     <div>
@@ -103,13 +103,14 @@
   </div>
   <nav>
     <button data-t="setup" class="">Setup</button>
-    <button data-t="teams" class="">Teams</button>
+    <button data-t="teams">Teams</button>
     <button data-t="goalies" class="">Goalies</button>
     <button data-t="slate" class="on">Slate</button>
   </nav>
 </header>
 
 <main>
+<div id="errBanner"></div>
 <section id="setup" class="">
   <h2>Settings</h2>
   <p class="hint">These six numbers drive every calculation.</p>
@@ -129,7 +130,7 @@
   <p class="note"><strong>Download model file (.html)</strong> saves the whole model with your numbers baked inside — open it on any device, offline. Edits save in the browser on the device you're using. On a phone the Slate tab switches to one card per game automatically.</p>
 </section>
 
-<section id="teams" class="">
+<section id="teams">
   <h2>Team ratings</h2>
   <p class="hint">xGF/60 and xGA/60. Off = attack vs league average. Def = goals conceded vs league average (higher is worse). Names must stay unique — the Slate tab matches on them.</p>
   <div class="scroll">
@@ -193,6 +194,18 @@
 
 <script>
 'use strict';
+
+function showError(msg){
+  var b=document.getElementById('errBanner');
+  if(!b) return;
+  b.style.display='block';
+  b.textContent='Model error: '+msg;
+}
+window.addEventListener('error', function(e){ showError(e.message || 'script error'); });
+
+(function(){
+try {
+
 const LS = 'nhl-poisson-model-v2';
 
 const SEED = {
@@ -209,7 +222,7 @@ const SEED = {
     ["Seattle Kraken",2.68,3.47],["St. Louis Blues",3.15,3.27],["Tampa Bay Lightning",3.22,3.02],["Toronto Maple Leafs",2.95,3.23],
     ["Utah Mammoth",3.51,2.91],["Vancouver Canucks",2.57,3.54],["Vegas Golden Knights",3.27,2.93],
     ["Washington Capitals",3.44,3.3],["Winnipeg Jets",3.06,3.39]
-  ].map(r=>({name:r[0],xgf:r[1],xga:r[2]})),
+  ].map(function(r){return {name:r[0],xgf:r[1],xga:r[2]};}),
   goalies:[
     ["I Sorokin",0.728],["L Ullmark",0.695],["J Hofer",0.573],["P Kochetkov",0.534],["J Oettinger",0.467],["J Fowler",0.461],
     ["S Varlamov",0.62],["N Daws",0.393],["J Markstrom",0.359],["A Hill",0.357],["T Jarry ",0.342],["D Commesso",0.339],
@@ -222,7 +235,7 @@ const SEED = {
     ["S Knight",-0.262],["S Murashov",-0.258],["J Annunen",-0.236],["A Silovs",-0.422],["D Kuemper",-0.417],["J Daccord",-0.469],
     ["L Brossoit",-0.177],["S Wedgewood",-0.56],["J Gibson",-0.645],["C DeSmith",-0.7],["J Allen",-0.701],["L Dostal",-0.714],
     ["S Cossa",-0.774],["C Lindgren",-0.863],["K Lankinen",-1.164]
-  ].map(r=>({name:r[0],gsax:r[1]})),
+  ].map(function(r){return {name:r[0],gsax:r[1]};}),
   slate:[
     {date:"12/30/2026",home:"Los Angeles Kings",away:"Toronto Maple Leafs",hg:"A Forsberg",ag:"S Bobrovsky",k:1.67,l:2.24,gh:3,ga:2,kal:"",fill:""},
     {date:"12/31/2026",home:"Ottawa Senators",away:"Pittsburgh Penguins",hg:"L Ullmark",ag:"A Silovs",k:1.49,l:2.81,gh:"",ga:"",kal:"",fill:""},
@@ -236,45 +249,45 @@ const SEED = {
   ]
 };
 
-let state = (function(){
-  let local=null, emb=null;
-  try{ const n=document.getElementById('embedded-state'); if(n&&n.textContent.trim()) emb=JSON.parse(n.textContent); }catch(e){}
-  try{ const r=localStorage.getItem(LS); if(r) local=JSON.parse(r); }catch(e){}
-  const c=[local,emb].filter(Boolean).filter(s=>s&&s.params&&s.teams);
-  if(c.length){ c.sort((a,b)=>(b.savedAt||0)-(a.savedAt||0)); return c[0]; }
+var state = (function(){
+  var local=null, emb=null;
+  try{ var nd=document.getElementById('embedded-state'); if(nd&&nd.textContent.trim()) emb=JSON.parse(nd.textContent); }catch(e){}
+  try{ var r=localStorage.getItem(LS); if(r) local=JSON.parse(r); }catch(e){}
+  var c=[local,emb].filter(Boolean).filter(function(s){return s&&s.params&&s.teams;});
+  if(c.length){ c.sort(function(a,b){return (b.savedAt||0)-(a.savedAt||0);}); return c[0]; }
   return JSON.parse(JSON.stringify(SEED));
 })();
 function save(){ state.savedAt=Date.now(); try{ localStorage.setItem(LS, JSON.stringify(state)); }catch(e){} }
 
-const n = v => { const x = parseFloat(v); return Number.isFinite(x) ? x : NaN; };
-const f2 = x => Number.isFinite(x) ? x.toFixed(2) : '—';
-const pct = x => Number.isFinite(x) ? (x*100).toFixed(1)+'%' : '—';
-const clamp = (x,a,b)=>Math.min(b,Math.max(a,x));
-const FACT=[1]; for(let i=1;i<=20;i++) FACT[i]=FACT[i-1]*i;
-const pois=(k,l)=>Math.exp(-l)*Math.pow(l,k)/FACT[k];
-function homeProb(lh,la){ let w=0,t=0; for(let i=0;i<=12;i++){ const pi=pois(i,lh); for(let j=0;j<=12;j++){ const p=pi*pois(j,la); if(i>j) w+=p; else if(i===j) t+=p; } } return w+0.52*t; }
-function overProb(l,k){ let u=0; for(let i=0;i<=k;i++) u+=pois(i,l); return 1-u; }
-function off(t){ const L=n(state.params.league), v=n(t.xgf); return (L>0&&Number.isFinite(v))?v/L:NaN; }
-function def(t){ const L=n(state.params.league), v=n(t.xga); return (L>0&&Number.isFinite(v))?v/L:NaN; }
-function gm(g){ const L=n(state.params.league), W=n(state.params.weight), v=parseFloat(g?g.gsax:''); if(!(L>0)||!Number.isFinite(v)) return NaN; return clamp(1-(v*W)/L,0.9,1.1); }
-const findTeam = nm => state.teams.find(t=>t.name===nm);
-const findGoalie = nm => state.goalies.find(g=>g.name===nm);
+const n = function(v){ var x=parseFloat(v); return Number.isFinite(x)?x:NaN; };
+const f2 = function(x){ return Number.isFinite(x)?x.toFixed(2):'—'; };
+const pct = function(x){ return Number.isFinite(x)?(x*100).toFixed(1)+'%':'—'; };
+const clamp = function(x,a,b){ return Math.min(b,Math.max(a,x)); };
+var FACT=[1]; for(var i=1;i<=20;i++) FACT[i]=FACT[i-1]*i;
+function pois(k,l){ return Math.exp(-l)*Math.pow(l,k)/FACT[k]; }
+function homeProb(lh,la){ var w=0,t=0; for(var i=0;i<=12;i++){ var pi=pois(i,lh); for(var j=0;j<=12;j++){ var p=pi*pois(j,la); if(i>j) w+=p; else if(i===j) t+=p; } } return w+0.52*t; }
+function overProb(l,k){ var u=0; for(var i=0;i<=k;i++) u+=pois(i,l); return 1-u; }
+function off(t){ var L=n(state.params.league), v=n(t.xgf); return (L>0&&Number.isFinite(v))?v/L:NaN; }
+function def(t){ var L=n(state.params.league), v=n(t.xga); return (L>0&&Number.isFinite(v))?v/L:NaN; }
+function gm(g){ var L=n(state.params.league), W=n(state.params.weight), v=parseFloat(g?g.gsax:''); if(!(L>0)||!Number.isFinite(v)) return NaN; return clamp(1-(v*W)/L,0.9,1.1); }
+function findTeam(nm){ return state.teams.find(function(t){return t.name===nm;}); }
+function findGoalie(nm){ return state.goalies.find(function(g){return g.name===nm;}); }
 function price(g){
-  const P=state.params, L=n(P.league), H=n(P.home), A=n(P.cal), CAP=n(P.cap);
-  const o={xgH:NaN,xgA:NaN,total:NaN,pover:NaN,ph:NaN,mkt:NaN,gap:NaN,ev:NaN,stake:NaN};
-  const ht=findTeam(g.home), at=findTeam(g.away);
+  var P=state.params, L=n(P.league), H=n(P.home), A=n(P.cal), CAP=n(P.cap);
+  var o={xgH:NaN,xgA:NaN,total:NaN,pover:NaN,ph:NaN,mkt:NaN,gap:NaN,ev:NaN,stake:NaN};
+  var ht=findTeam(g.home), at=findTeam(g.away);
   if(L>0&&ht&&at){
-    const oH=off(ht), dH=def(ht), oA=off(at), dA=def(at);
-    const gmA=gm(findGoalie(g.ag)), gmH=gm(findGoalie(g.hg));
+    var oH=off(ht), dH=def(ht), oA=off(at), dA=def(at);
+    var gmA=gm(findGoalie(g.ag)), gmH=gm(findGoalie(g.hg));
     if(Number.isFinite(oH)&&Number.isFinite(dA)) o.xgH=L*oH*dA*(Number.isFinite(gmA)?gmA:1)*(1+H);
     if(Number.isFinite(oA)&&Number.isFinite(dH)) o.xgA=L*oA*dH*(Number.isFinite(gmH)?gmH:1)*(1-H);
   }
   if(Number.isFinite(o.xgH)&&Number.isFinite(o.xgA)){
     o.total=o.xgH+o.xgA; o.pover=overProb(o.total,6);
-    const raw=homeProb(o.xgH,o.xgA);
+    var raw=homeProb(o.xgH,o.xgA);
     o.ph=(Number.isFinite(A)&&A>0)?Math.pow(raw,A)/(Math.pow(raw,A)+Math.pow(1-raw,A)):raw;
   }
-  const k=n(g.k), l=n(g.l);
+  var k=n(g.k), l=n(g.l);
   if(k>1&&l>1){
     o.mkt=(1/k)/((1/k)+(1/l));
     if(Number.isFinite(o.ph)){ o.gap=o.ph-o.mkt; o.ev=o.ph*(k-1)-(1-o.ph); o.stake=clamp((o.ph*k-1)/(k-1),0,Number.isFinite(CAP)?CAP:1); }
@@ -282,141 +295,141 @@ function price(g){
   return o;
 }
 function result(g){
-  const gh=parseFloat(g.gh), ga=parseFloat(g.ga);
+  var gh=parseFloat(g.gh), ga=parseFloat(g.ga);
   if(Number.isFinite(gh)&&Number.isFinite(ga)&&gh>=0&&ga>=0)
     return {winner: gh>ga?'H':ga>gh?'A':'', ou:(gh+ga)>6.5?'O':'U'};
   return {winner:'', ou:''};
 }
 
-const $ = s=>document.querySelector(s);
-const el=(t,c,txt)=>{const e=document.createElement(t); if(c)e.className=c; if(txt!==undefined)e.textContent=txt; return e;};
-const td=ch=>{const c=document.createElement('td'); c.appendChild(ch); return c;};
-function inp(type,val,cls){ const i=document.createElement('input'); i.type=type; i.className=cls; i.value=(val===undefined||val===null)?'':val; if(type==='number') i.step='any'; return i; }
-function sel(opts,val,cls){ const s=document.createElement('select'); s.className=cls; const b=document.createElement('option'); b.value=''; b.textContent='—'; s.appendChild(b); opts.forEach(o=>{const op=document.createElement('option'); op.value=o; op.textContent=o; s.appendChild(op);}); if(val) s.value=val; return s; }
-function fillSel(v){ const s=document.createElement('select'); s.className='s-fill'; [['','—'],['Y','Y'],['N','N']].forEach(([a,b])=>{const op=document.createElement('option'); op.value=a; op.textContent=b; s.appendChild(op);}); s.value=v||''; return s; }
-function lbl(txt){ const s=document.createElement('span'); s.className='lbl'; s.textContent=txt; return s; }
+var $ = function(s){ return document.querySelector(s); };
+function el(t,c,txt){ var e=document.createElement(t); if(c)e.className=c; if(txt!==undefined)e.textContent=txt; return e; }
+function td(ch){ var c=document.createElement('td'); c.appendChild(ch); return c; }
+function inp(type,val,cls){ var i=document.createElement('input'); i.type=type; i.className=cls; i.value=(val===undefined||val===null)?'':val; if(type==='number') i.step='any'; return i; }
+function sel(opts,val,cls){ var s=document.createElement('select'); s.className=cls; var b=document.createElement('option'); b.value=''; b.textContent='—'; s.appendChild(b); opts.forEach(function(o){var op=document.createElement('option'); op.value=o; op.textContent=o; s.appendChild(op);}); if(val) s.value=val; return s; }
+function fillSel(v){ var s=document.createElement('select'); s.className='s-fill'; [['','—'],['Y','Y'],['N','N']].forEach(function(a){var op=document.createElement('option'); op.value=a[0]; op.textContent=a[1]; s.appendChild(op);}); s.value=v||''; return s; }
+function lbl(txt){ var s=document.createElement('span'); s.className='lbl'; s.textContent=txt; return s; }
 
-function fillParams(){ document.querySelectorAll('[data-p]').forEach(i=>{ i.value=state.params[i.dataset.p]; }); }
-document.addEventListener('input', e=>{ const i=e.target.closest('[data-p]'); if(!i) return; state.params[i.dataset.p]=parseFloat(i.value); save(); recalc(); });
+function fillParams(){ document.querySelectorAll('[data-p]').forEach(function(i){ i.value = state.params[i.dataset.p]; }); }
+document.addEventListener('input', function(e){ var i=e.target.closest('[data-p]'); if(!i) return; state.params[i.dataset.p]=parseFloat(i.value); save(); recalc(); });
 
 function renderTeams(){
-  const b=$('#teamBody'); b.textContent='';
-  state.teams.forEach((t,i)=>{
-    const tr=document.createElement('tr'); tr.dataset.i=i;
+  var b=$('#teamBody'); b.textContent='';
+  state.teams.forEach(function(t,i){
+    var tr=document.createElement('tr'); tr.dataset.i=i;
     tr.appendChild(td(inp('text',t.name,'t-name')));
     tr.appendChild(td(inp('number',t.xgf,'t-xgf')));
     tr.appendChild(td(inp('number',t.xga,'t-xga')));
     tr.appendChild(td(el('span','calc off')));
     tr.appendChild(td(el('span','calc def')));
-    const rm=el('button','del','×'); rm.title='Remove team';
-    rm.addEventListener('click',()=>{ state.teams.splice(i,1); save(); renderTeams(); refreshSelects(); recalc(); });
+    var rm=el('button','del','×'); rm.title='Remove team';
+    rm.addEventListener('click',function(){ state.teams.splice(i,1); save(); renderTeams(); refreshSelects(); recalc(); });
     tr.appendChild(td(rm)); b.appendChild(tr);
   });
 }
 function renderGoalies(){
-  const b=$('#goalieBody'); b.textContent='';
-  state.goalies.forEach((g,i)=>{
-    const tr=document.createElement('tr'); tr.dataset.i=i;
+  var b=$('#goalieBody'); b.textContent='';
+  state.goalies.forEach(function(g,i){
+    var tr=document.createElement('tr'); tr.dataset.i=i;
     tr.appendChild(td(inp('text',g.name,'g-name')));
     tr.appendChild(td(inp('number',g.gsax,'g-gsax')));
     tr.appendChild(td(el('span','calc gm')));
-    const rm=el('button','del','×'); rm.title='Remove goalie';
-    rm.addEventListener('click',()=>{ state.goalies.splice(i,1); save(); renderGoalies(); refreshSelects(); recalc(); });
+    var rm=el('button','del','×'); rm.title='Remove goalie';
+    rm.addEventListener('click',function(){ state.goalies.splice(i,1); save(); renderGoalies(); refreshSelects(); recalc(); });
     tr.appendChild(td(rm)); b.appendChild(tr);
   });
 }
-$('#teamBody').addEventListener('input', e=>{
-  const tr=e.target.closest('tr'); if(!tr) return; const t=state.teams[+tr.dataset.i], c=e.target.className;
+$('#teamBody').addEventListener('input', function(e){
+  var tr=e.target.closest('tr'); if(!tr) return; var t=state.teams[+tr.dataset.i], c=e.target.className;
   if(c==='t-name'){ t.name=e.target.value; refreshSelects(); }
   if(c==='t-xgf') t.xgf=parseFloat(e.target.value);
   if(c==='t-xga') t.xga=parseFloat(e.target.value);
   save(); recalc();
 });
-$('#goalieBody').addEventListener('input', e=>{
-  const tr=e.target.closest('tr'); if(!tr) return; const g=state.goalies[+tr.dataset.i], c=e.target.className;
+$('#goalieBody').addEventListener('input', function(e){
+  var tr=e.target.closest('tr'); if(!tr) return; var g=state.goalies[+tr.dataset.i], c=e.target.className;
   if(c==='g-name'){ g.name=e.target.value; refreshSelects(); }
   if(c==='g-gsax') g.gsax=parseFloat(e.target.value);
   save(); recalc();
 });
-$('#addTeam').addEventListener('click',()=>{ state.teams.push({name:'',xgf:NaN,xga:NaN}); save(); renderTeams(); refreshSelects(); recalc(); });
-$('#addGoalie').addEventListener('click',()=>{ state.goalies.push({name:'',gsax:NaN}); save(); renderGoalies(); refreshSelects(); recalc(); });
+$('#addTeam').addEventListener('click',function(){ state.teams.push({name:'',xgf:NaN,xga:NaN}); save(); renderTeams(); refreshSelects(); recalc(); });
+$('#addGoalie').addEventListener('click',function(){ state.goalies.push({name:'',gsax:NaN}); save(); renderGoalies(); refreshSelects(); recalc(); });
 
 function makeRow(g,i){
-  const tr=document.createElement('tr'); tr.dataset.i=i;
+  var tr=document.createElement('tr'); tr.dataset.i=i;
   tr.appendChild(td(inp('text',g.date,'s-date')));
-  tr.appendChild(td(sel(state.teams.map(t=>t.name), g.home, 's-home')));
-  tr.appendChild(td(sel(state.teams.map(t=>t.name), g.away, 's-away')));
-  tr.appendChild(td(sel(state.goalies.map(x=>x.name).filter(Boolean), g.hg, 's-hg')));
-  tr.appendChild(td(sel(state.goalies.map(x=>x.name).filter(Boolean), g.ag, 's-ag')));
-  ['xgH','xgA','total','pover','ph'].forEach(k=>tr.appendChild(td(el('span','calc '+k))));
+  tr.appendChild(td(sel(state.teams.map(function(t){return t.name;}), g.home, 's-home')));
+  tr.appendChild(td(sel(state.teams.map(function(t){return t.name;}), g.away, 's-away')));
+  tr.appendChild(td(sel(state.goalies.map(function(x){return x.name;}).filter(Boolean), g.hg, 's-hg')));
+  tr.appendChild(td(sel(state.goalies.map(function(x){return x.name;}).filter(Boolean), g.ag, 's-ag')));
+  ['xgH','xgA','total','pover','ph'].forEach(function(k){ tr.appendChild(td(el('span','calc '+k))); });
   tr.appendChild(td(inp('number',g.k,'s-k')));
   tr.appendChild(td(inp('number',g.l,'s-l')));
-  ['mkt','gap','ev','stake'].forEach(k=>tr.appendChild(td(el('span','calc '+k))));
+  ['mkt','gap','ev','stake'].forEach(function(k){ tr.appendChild(td(el('span','calc '+k))); });
   tr.appendChild(td(inp('number',g.kal,'s-kal')));
   tr.appendChild(td(fillSel(g.fill)));
   tr.appendChild(td(inp('number',g.gh,'s-gh')));
   tr.appendChild(td(inp('number',g.ga,'s-ga')));
   tr.appendChild(td(el('span','calc winner')));
   tr.appendChild(td(el('span','calc our')));
-  const rm=el('button','del','×'); rm.title='Remove game';
-  rm.addEventListener('click',()=>{ state.slate.splice(i,1); save(); renderSlate(); recalc(); });
+  var rm=el('button','del','×'); rm.title='Remove game';
+  rm.addEventListener('click',function(){ state.slate.splice(i,1); save(); renderSlate(); recalc(); });
   tr.appendChild(td(rm));
   return tr;
 }
 
 function makeCard(g,i){
-  const c=el('div','gcard'); c.dataset.i=i;
-  const top=el('div','gc-top');
+  var c=el('div','gcard'); c.dataset.i=i;
+  var top=el('div','gc-top');
   top.appendChild(inp('text',g.date,'s-date'));
-  const rm=el('button','del','×'); rm.title='Remove game';
-  rm.addEventListener('click',()=>{ state.slate.splice(i,1); save(); renderSlate(); recalc(); });
+  var rm=el('button','del','×'); rm.title='Remove game';
+  rm.addEventListener('click',function(){ state.slate.splice(i,1); save(); renderSlate(); recalc(); });
   top.appendChild(rm); c.appendChild(top);
 
-  const m=el('div','gc-match');
-  m.appendChild(sel(state.teams.map(t=>t.name), g.home, 's-home'));
+  var m=el('div','gc-match');
+  m.appendChild(sel(state.teams.map(function(t){return t.name;}), g.home, 's-home'));
   m.appendChild(el('span','vs','vs'));
-  m.appendChild(sel(state.teams.map(t=>t.name), g.away, 's-away'));
+  m.appendChild(sel(state.teams.map(function(t){return t.name;}), g.away, 's-away'));
   c.appendChild(m);
 
-  const gl=el('div','gc-line');
-  gl.appendChild(sel(state.goalies.map(x=>x.name).filter(Boolean), g.hg, 's-hg'));
-  gl.appendChild(sel(state.goalies.map(x=>x.name).filter(Boolean), g.ag, 's-ag'));
+  var gl=el('div','gc-line');
+  gl.appendChild(sel(state.goalies.map(function(x){return x.name;}).filter(Boolean), g.hg, 's-hg'));
+  gl.appendChild(sel(state.goalies.map(function(x){return x.name;}).filter(Boolean), g.ag, 's-ag'));
   c.appendChild(gl);
 
-  const st=el('div','gc-stats');
-  [['P(Home)','ph'],['Mkt Home','mkt'],['Gap','gap'],['EV','ev'],['Stake','stake'],['Total','total'],['O 6.5','pover']].forEach(([L,k])=>{
-    const d=document.createElement('div'); d.appendChild(lbl(L)); const v=el('span','calc '+k); d.appendChild(v); st.appendChild(d);
+  var st=el('div','gc-stats');
+  [['P(Home)','ph'],['Mkt Home','mkt'],['Gap','gap'],['EV','ev'],['Stake','stake'],['Total','total'],['O 6.5','pover']].forEach(function(p){
+    var d=document.createElement('div'); d.appendChild(lbl(p[0])); d.appendChild(el('span','calc '+p[1])); st.appendChild(d);
   });
   c.appendChild(st);
 
-  const od=el('div','gc-inputs');
-  [['Home odds','s-k','number',g.k],['Away odds','s-l','number',g.l],['Kalshi ¢','s-kal','number',g.kal]].forEach(([L,cls,type,val])=>{
-    const d=document.createElement('div'); const lb=document.createElement('label'); lb.textContent=L; d.appendChild(lb); d.appendChild(inp(type,val,cls)); od.appendChild(d);
+  var od=el('div','gc-inputs');
+  [['Home odds','s-k','number',g.k],['Away odds','s-l','number',g.l],['Kalshi ¢','s-kal','number',g.kal]].forEach(function(p){
+    var d=document.createElement('div'); var lb=document.createElement('label'); lb.textContent=p[0]; d.appendChild(lb); d.appendChild(inp(p[2],p[3],p[1])); od.appendChild(d);
   });
-  { const d=document.createElement('div'); const lb=document.createElement('label'); lb.textContent='Filled?';
-    const s=fillSel(g.fill); s.className='s-fill'; d.appendChild(lb); d.appendChild(s); od.appendChild(d); }
+  (function(){ var d=document.createElement('div'); var lb=document.createElement('label'); lb.textContent='Filled?';
+    var s=fillSel(g.fill); s.className='s-fill'; d.appendChild(lb); d.appendChild(s); od.appendChild(d); })();
   c.appendChild(od);
 
-  const sc=el('div','gc-score');
-  [['H goals','s-gh',g.gh],['A goals','s-ga',g.ga]].forEach(([L,cls,val])=>{
-    const d=document.createElement('div'); const lb=document.createElement('label'); lb.textContent=L; d.appendChild(lb); d.appendChild(inp('number',val,cls)); sc.appendChild(d);
+  var sc=el('div','gc-score');
+  [['H goals','s-gh',g.gh],['A goals','s-ga',g.ga]].forEach(function(p){
+    var d=document.createElement('div'); var lb=document.createElement('label'); lb.textContent=p[0]; d.appendChild(lb); d.appendChild(inp('number',p[2],p[1])); sc.appendChild(d);
   });
-  [['Winner','winner'],['O/U','our']].forEach(([L,k])=>{
-    const d=el('div','out'); d.appendChild(lbl(L)); d.appendChild(el('span','calc '+k)); sc.appendChild(d);
+  [['Winner','winner'],['O/U','our']].forEach(function(p){
+    var d=el('div','out'); d.appendChild(lbl(p[0])); d.appendChild(el('span','calc '+p[1])); sc.appendChild(d);
   });
   c.appendChild(sc);
   return c;
 }
 
 function renderSlate(){
-  const b=$('#slateBody'); b.textContent='';
-  const cl=$('#cardList'); cl.textContent='';
-  state.slate.forEach((g,i)=>{ b.appendChild(makeRow(g,i)); cl.appendChild(makeCard(g,i)); });
+  var b=$('#slateBody'); b.textContent='';
+  var cl=$('#cardList'); cl.textContent='';
+  state.slate.forEach(function(g,i){ b.appendChild(makeRow(g,i)); cl.appendChild(makeCard(g,i)); });
 }
 function edit(e){
-  const host=e.target.closest('[data-i]'); if(!host) return;
-  const i=+host.dataset.i, g=state.slate[i]; if(!g) return;
-  const c=e.target.className;
+  var host=e.target.closest('[data-i]'); if(!host) return;
+  var i=+host.dataset.i, g=state.slate[i]; if(!g) return;
+  var c=e.target.className;
   if(c==='s-date') g.date=e.target.value;
   else if(c==='s-home') g.home=e.target.value;
   else if(c==='s-away') g.away=e.target.value;
@@ -432,34 +445,34 @@ function edit(e){
 }
 $('#slate').addEventListener('input', edit);
 $('#slate').addEventListener('change', edit);
-$('#addGame').addEventListener('click',()=>{ state.slate.push({date:'',home:'',away:'',hg:'',ag:'',k:'',l:'',gh:'',ga:'',kal:'',fill:''}); save(); renderSlate(); recalc(); });
+$('#addGame').addEventListener('click',function(){ state.slate.push({date:'',home:'',away:'',hg:'',ag:'',k:'',l:'',gh:'',ga:'',kal:'',fill:''}); save(); renderSlate(); recalc(); });
 
 function refreshSelects(){
-  const tN=state.teams.map(t=>t.name), gN=state.goalies.map(x=>x.name).filter(Boolean);
-  document.querySelectorAll('#slate [data-i]').forEach(host=>{
-    const g=state.slate[+host.dataset.i]; if(!g) return;
-    [['s-home',tN,'home'],['s-away',tN,'away'],['s-hg',gN,'hg'],['s-ag',gN,'ag']].forEach(([cls,opts,key])=>{
-      const s=host.querySelector('.'+cls); if(!s) return; const cur=g[key]||'';
-      s.textContent=''; const bl=document.createElement('option'); bl.value=''; bl.textContent='—'; s.appendChild(bl);
-      opts.forEach(o=>{const op=document.createElement('option'); op.value=o; op.textContent=o; s.appendChild(op);});
+  var tN=state.teams.map(function(t){return t.name;}), gN=state.goalies.map(function(x){return x.name;}).filter(Boolean);
+  document.querySelectorAll('#slate [data-i]').forEach(function(host){
+    var g=state.slate[+host.dataset.i]; if(!g) return;
+    [['s-home',tN,'home'],['s-away',tN,'away'],['s-hg',gN,'hg'],['s-ag',gN,'ag']].forEach(function(p){
+      var s=host.querySelector('.'+p[0]); if(!s) return; var cur=g[p[2]]||'';
+      s.textContent=''; var bl=document.createElement('option'); bl.value=''; bl.textContent='—'; s.appendChild(bl);
+      p[1].forEach(function(o){var op=document.createElement('option'); op.value=o; op.textContent=o; s.appendChild(op);});
       s.value=cur; if(s.value!==cur) s.value='';
     });
   });
 }
 
 function recalc(){
-  const THR=n(state.params.thresh);
-  state.teams.forEach((t,i)=>{ const tr=document.querySelector('#teamBody tr[data-i="'+i+'"]'); if(!tr) return;
+  var THR=n(state.params.thresh);
+  state.teams.forEach(function(t,i){ var tr=document.querySelector('#teamBody tr[data-i="'+i+'"]'); if(!tr) return;
     tr.querySelector('.off').textContent=(Number.isFinite(off(t))?off(t).toFixed(3):'—');
     tr.querySelector('.def').textContent=(Number.isFinite(def(t))?def(t).toFixed(3):'—'); });
-  state.goalies.forEach((g,i)=>{ const tr=document.querySelector('#goalieBody tr[data-i="'+i+'"]'); if(!tr) return;
+  state.goalies.forEach(function(g,i){ var tr=document.querySelector('#goalieBody tr[data-i="'+i+'"]'); if(!tr) return;
     tr.querySelector('.gm').textContent=(Number.isFinite(gm(g))?gm(g).toFixed(3):'—'); });
 
-  state.slate.forEach((g,i)=>{
-    const r=price(g), res=result(g);
-    const hit = Number.isFinite(r.gap)&&Number.isFinite(THR)&&r.gap>=THR;
-    document.querySelectorAll('#slate [data-i="'+i+'"]').forEach(host=>{
-      const set=(k,v)=>{const s=host.querySelector('.'+k); if(s) s.textContent=v;};
+  state.slate.forEach(function(g,i){
+    var r=price(g), res=result(g);
+    var hit = Number.isFinite(r.gap)&&Number.isFinite(THR)&&r.gap>=THR;
+    document.querySelectorAll('#slate [data-i="'+i+'"]').forEach(function(host){
+      function set(k,v){ var s=host.querySelector('.'+k); if(s) s.textContent=v; }
       set('xgH',f2(r.xgH)); set('xgA',f2(r.xgA)); set('total',f2(r.total));
       set('pover',pct(r.pover)); set('ph',pct(r.ph)); set('mkt',pct(r.mkt));
       set('gap',Number.isFinite(r.gap)?((r.gap>0?'+':'')+(r.gap*100).toFixed(1)+'%'):'—');
@@ -472,12 +485,12 @@ function recalc(){
 }
 
 function downloadBlob(name, text, type){
-  const blob=new Blob([text],{type:type});
-  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name;
+  var blob=new Blob([text],{type:type});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name;
   document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1500);
 }
-$('#dlModel').addEventListener('click',()=>{
+$('#dlModel').addEventListener('click',function(){
   save();
-  let html='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+  var html='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
   html=html.replace(/</body></html>
